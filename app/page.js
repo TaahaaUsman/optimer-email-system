@@ -1,5 +1,7 @@
 import Form from "./components/Form";
 
-export default function Home() {
+const page = () => {
   return <Form />;
-}
+};
+
+export default page;
